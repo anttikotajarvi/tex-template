@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lot
+*.lof
+
+# VS Code local history
+.vscode/*.db
+
+# macOS
+.DS_Store

@@ -1,0 +1,54 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+
+% Basic packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{siunitx}
+
+% Bibliography
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{references.bib}
+
+% Document metadata
+\title{Project Title}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A short summary of your work goes here. Replace this text with the goal, key contributions, and outcomes.
+\end{abstract}
+
+\section{Introduction}
+\input{sections/introduction}
+
+\section{Methods}
+\input{sections/methods}
+
+\section{Results}
+Describe your results. Include figures like Figure~\ref{fig:placeholder} and cite references such as~\cite{lamport1994latex}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\linewidth]{figures/placeholder.pdf}
+    \caption{Replace the placeholder with your figure.}
+    \label{fig:placeholder}
+\end{figure}
+
+\section{Conclusion}
+Summarize your findings and outline future work.
+
+\printbibliography
+
+\end{document}

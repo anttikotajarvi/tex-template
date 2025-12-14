@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build PDF",
+      "type": "shell",
+      "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$latex"
+    },
+    {
+      "label": "Clean PDF build",
+      "type": "shell",
+      "command": "latexmk -C -outdir=build",
+      "problemMatcher": []
+    }
+  ]
+}
